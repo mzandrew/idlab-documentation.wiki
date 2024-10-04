@@ -1,4 +1,4 @@
-# schematic:
+# schematic
 
 ${CURRENT_DATE} is useful in a text field to keep the "last touched" date accurate when making a pdf
 
@@ -7,11 +7,11 @@ make a pdf of the schematic by choosing the "plot" icon in the menubar
 keyboard equivalents:
 * w for wire
 
-# symbol editor:
+# symbol editor
 
 To place a line above pin text, add curly brackets {} around the name, and prefix with the (~) character. In case of a pin name where only a part of it is active low, and hence, not all of it needs a bar above, e.g. \~{SPD_LED}/GPIO2.
 
-# layout:
+# layout
 
 The board outline is on edge.cuts layer
 
@@ -40,9 +40,9 @@ switch layers with +/-
 copper keepout: it's called "rule area"
 
 heirarchical layout:
-install 2 plugins: "place footprints" and "replicate layout" (from main kicad interface, not pcb or sch; tools->plugin manager->select 2 plugins->apply pending changes)
-select 1 component from the sheet that's already placed in the correct spot; run "place footprints" on that with the x and y (or radial) spacing you want; feel free to customize the locations of some or all of the corresponding items before the next step; then re-select that first item and run "replicate layout" on it; the sheets will be duplicated based on the current positions of the corresponding items
-this serves as the "make_like_reuse" functionality from pads
+* install 2 plugins: "place footprints" and "replicate layout" (from main kicad interface, not pcb or sch; tools->plugin manager->select 2 plugins->apply pending changes)
+* select 1 component from the sheet that's already placed in the correct spot; run "place footprints" on that with the x and y (or radial) spacing you want; feel free to customize the locations of some or all of the corresponding items before the next step; then * re-select that first item and run "replicate layout" on it; the sheets will be duplicated based on the current positions of the corresponding items
+* this serves as the "make_like_reuse" functionality from pads
 
 once you have grouped entities, to adjust them individually, you must "enter group"
 
@@ -69,11 +69,11 @@ you can change the relative opacities of zones, tracks, pads, vias in the appear
 
 generate gerbers by choosing the "plot" icon in the menubar; some fab houses accept kicad_pcb files directly, so this step is often not necessary.  Just make sure you reflood zones, check drc/lvs and (importantly) save the file again before uploading.
 
-# footprint editor:
+# footprint editor
 
 to affect multiple pads, adjust one, then copy pad properties (context-menu), then apply pad properties to multi-selected other pads
 
-# both schematic and layout:
+# both schematic and layout
 
 when box-selecting, use ctrl+shift to remove from the selection
 
@@ -84,7 +84,7 @@ solution is to use "Value" field and show it on silkscreen layer and hide actual
 
 use a net tie object to bridge nets together
 
-# other helpful information:
+# other helpful information
 
 kicad design rules for 6/6 boards:
 design rule constraints:
@@ -137,7 +137,7 @@ reasons we like kicad over PADS:
 * hierarchical stuff just works (except numbering)
 * picks up and drags things that are not already terminated or already have a corner
 
-# unsorted:
+# unsorted
 
 pip3 install svg2mod
 svg2mod QRcode.dxf
