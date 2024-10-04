@@ -1,1 +1,3 @@
-Welcome to the idlab-documentation wiki!
+This is the idlab-documentation wiki.
+
+[kicad notes](kicad)
