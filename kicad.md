@@ -13,6 +13,8 @@ To place a line above pin text, add curly brackets {} around the name, and prefi
 
 # layout
 
+You can adjust the increment for rotations from the menu:  Preferences / Preferences / PCB Editor / Editing Options / "step for rotate commands"
+
 The board outline is on edge.cuts layer
 
 Use the spacebar to set a second (temporary) origin
