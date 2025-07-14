@@ -13,6 +13,8 @@ To place a line above pin text, add curly brackets {} around the name, and prefi
 
 # layout
 
+To export an svg of the board outline, do: File / Plot / Plot Format: SVG, then unselect all layers except edge.cuts
+
 You can adjust the increment for rotations from the menu:  Preferences / Preferences / PCB Editor / Editing Options / "step for rotate commands"
 
 The board outline is on edge.cuts layer
